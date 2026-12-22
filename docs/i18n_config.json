@@ -1,0 +1,24 @@
+{
+  "source_locale": "en",
+  "locales": [
+    "gu",
+    "hi"
+  ],
+  "do_not_translate_keys": [
+    "app.name",
+    "pickup.mode.upi",
+    "settings.digits.latin"
+  ],
+  "warning_codes": [
+    "GLOSSARY_VIOLATION",
+    "MISSING_KEY",
+    "UNTRANSLATED"
+  ],
+  "error_codes": [
+    "DUPLICATE_KEY",
+    "PLACEHOLDER_MISMATCH",
+    "PLURAL_SHAPE",
+    "STALE_KEY",
+    "WHITESPACE"
+  ]
+}

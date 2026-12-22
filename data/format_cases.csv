@@ -1,0 +1,67 @@
+case_id,fn,locale,digits,input,expected,note
+F01,money,en,latin,0,₹0.00,zero
+F02,money,en,latin,5,₹0.05,five paise
+F03,money,en,latin,100,₹1.00,one rupee
+F04,money,en,latin,99999,₹999.99,below a thousand rupees
+F05,money,en,latin,123456,"₹1,234.56",first comma
+F06,money,en,latin,12345678,"₹1,23,456.78",lakh grouping
+F07,money,en,latin,1234567890,"₹1,23,45,678.90",crore grouping
+F08,money,en,latin,-125000,"-₹1,250.00",negative adjustment
+F09,money,gu,native,12345678,"₹૧,૨૩,૪૫૬.૭૮",Gujarati digits
+F10,money,hi,native,100050,"₹१,०००.५०",Devanagari digits
+F11,money,gu,latin,100050,"₹1,000.50","Gujarati text, Latin digits"
+F12,money,en,latin,12.5,—,not whole paise
+F13,money,en,latin,abc,—,not a number
+F14,money_short,en,latin,4532049,"₹45,320","below one lakh rupees, rounded to rupees"
+F15,money_short,en,latin,4532050,"₹45,321",half rupee rounds up
+F16,money_short,en,latin,9999949,"₹99,999",just below one lakh
+F17,money_short,en,latin,9999950,₹1 lakh,rounds up to one lakh
+F18,money_short,en,latin,10000000,₹1 lakh,exactly one lakh
+F19,money_short,en,latin,12345678,₹1.2 lakh,1.2 lakh
+F20,money_short,en,latin,12500000,₹1.3 lakh,1.25 lakh rounds half up
+F21,money_short,en,latin,999600000,₹1 crore,99.96 lakh rounds to 1 crore
+F22,money_short,en,latin,2000000000,₹2 crore,"2 crore, no .0"
+F23,money_short,en,latin,-48000000,-₹4.8 lakh,negative
+F24,money_short,hi,latin,48000000,₹4.8 लाख,Hindi unit word
+F25,money_short,gu,native,1234500000,₹૧.૨ કરોડ,Gujarati crore with native digits
+F26,weight,en,latin,0,0 g,zero grams
+F27,weight,en,latin,850,850 g,grams
+F28,weight,en,latin,999,999 g,largest gram value
+F29,weight,en,latin,1000,1.0 kg,one kg shows .0
+F30,weight,en,latin,1249,1.2 kg,rounds down
+F31,weight,en,latin,1250,1.3 kg,half rounds up
+F32,weight,en,latin,1950,2.0 kg,rounds up to 2.0
+F33,weight,en,latin,123456789,"1,23,456.8 kg",Indian grouping in kg
+F34,weight,hi,latin,850,850 ग्राम,Hindi gram unit
+F35,weight,gu,native,12450,૧૨.૫ કિલો,"Gujarati kg, native digits"
+F36,weight,hi,native,186350,१८६.४ किलो,Devanagari digits
+F37,weight,en,latin,-5,—,negative weight
+F38,date,en,latin,2026-12-12,12 Dec 2026,day without leading zero
+F39,date,en,latin,2026-01-05,5 Jan 2026,January
+F40,date,hi,latin,2026-12-12,12 दिस॰ 2026,Hindi month
+F41,date,gu,latin,2026-08-15,15 ઑગસ્ટ 2026,Gujarati month
+F42,date,gu,native,2026-11-04,૪ નવે ૨૦૨૬,Gujarati digits
+F43,date,hi,native,2027-03-31,३१ मार्च २०२७,Devanagari digits
+F44,date,en,latin,2027-02-29,—,not a real date
+F45,date,en,latin,12/12/2026,—,wrong format
+F46,relative_day,en,latin,2026-12-12|2026-12-12,Today,same day
+F47,relative_day,en,latin,2026-12-11|2026-12-12,Yesterday,yesterday
+F48,relative_day,en,latin,2026-12-13|2026-12-12,Tomorrow,tomorrow
+F49,relative_day,en,latin,2026-12-31|2027-01-01,Yesterday,yesterday across a year
+F50,relative_day,en,latin,2028-03-01|2028-02-29,Tomorrow,tomorrow after a leap day
+F51,relative_day,en,latin,2026-12-10|2026-12-12,10 Dec 2026,two days ago shows the date
+F52,relative_day,gu,latin,2026-12-11|2026-12-12,ગઈકાલે,Gujarati yesterday
+F53,relative_day,hi,latin,2026-12-13|2026-12-12,कल,Hindi tomorrow
+F54,relative_day,hi,native,2026-11-30|2026-12-12,३० नव॰ २०२६,older date in Devanagari digits
+F55,count,en,latin,today.stops_count|0,0 stops,English zero is plural
+F56,count,en,latin,today.stops_count|1,1 stop,English one
+F57,count,en,latin,today.done_count|12,12 pickups done,English many
+F58,count,hi,latin,today.done_count|0,0 पिकअप पूरा,Hindi zero uses the one form
+F59,count,hi,latin,today.done_count|1,1 पिकअप पूरा,Hindi one
+F60,count,hi,latin,today.done_count|3,3 पिकअप पूरे,Hindi other
+F61,count,gu,latin,pickup.items_count|0,0 વસ્તુ,Gujarati zero uses the one form
+F62,count,gu,latin,pickup.items_count|2,2 વસ્તુઓ,Gujarati other
+F63,count,gu,native,pickup.items_count|14,૧૪ વસ્તુઓ,Gujarati other with native digits
+F64,count,gu,latin,today.stops_count|1,1 સ્ટોપ,Gujarati one
+F65,count,hi,native,sync.pending|1,१ पिकअप सिंक होना बाकी,Hindi one with native digits
+F66,count,gu,latin,rates.ward_note|19,Same rates in all 19 wards.,missing Gujarati key falls back to English

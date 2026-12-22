@@ -1,0 +1,11 @@
+{
+  "a.title": "नमस्ते {name}",
+  "a.count": {
+    "one": "{count} थैला",
+    "other": "{count} थैले"
+  },
+  "a.pay": "नकद में भुगतान करें",
+  "a.same": "ठीक है",
+  "a.brand": "Taraazu",
+  "a.gone": "अलविदा"
+}

@@ -1,0 +1,11 @@
+{
+  "a.title": "Hello {name}",
+  "a.count": {
+    "one": "{count} bag",
+    "other": "{count} bags"
+  },
+  "a.pay": "Pay in cash",
+  "a.same": "OK",
+  "a.brand": "Taraazu",
+  "a.gone": "Bye"
+}

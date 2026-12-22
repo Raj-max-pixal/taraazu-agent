@@ -1,0 +1,20 @@
+term_en,hi,gu,rule,note
+Taraazu,Taraazu,Taraazu,keep_english,Brand name. Always in Latin letters.
+UPI,UPI,UPI,keep_english,Payment system name. Agents and households read it in Latin letters.
+PET,PET,PET,keep_english,Plastic code printed on bottles.
+pickup,पिकअप,પિકઅપ,translate,Transliterated; agents already use the English word.
+household,घर,ઘર,translate,Any home or shop that sells dry waste to Taraazu.
+agent,एजेंट,એજન્ટ,translate,
+weight,वज़न,વજન,translate,Hindi spelling with the dot (nukta) under ज़.
+rate,भाव,ભાવ,translate,Price per kg or per piece. Not 'रेट' / 'રેટ'.
+receipt,रसीद,રસીદ,translate,Not 'बिल' / 'બિલ'; a receipt is not a bill.
+ward,वार्ड,વોર્ડ,translate,
+cash,नकद,રોકડ,translate,Not 'कैश' / 'કેશ'.
+newspaper,अख़बार,છાપાં,translate,"Gujarati: use છાપાં (what households say), not અખબાર."
+cardboard,गत्ता,પૂંઠાં,translate,Not 'कार्डबोर्ड'.
+e-waste,ई-कचरा,ઈ-કચરો,translate,
+glass,कांच,કાચ,translate,
+kg,किलो,કિલો,translate,Unit for weight.
+route,रूट,રૂટ,translate,The agent's list of stops for the day.
+supervisor,सुपरवाइज़र,સુપરવાઇઝર,translate,
+sync,सिंक,સિંક,translate,Sending saved pickups to the co-op server.
