@@ -1,0 +1,41 @@
+case_id,raw_link,screen,pickup_id,ward,stars,date,agent_code,ref_code,slot,lang,reason,rule
+G01,https://taraazu.example/p/TZ-204517,PickupStatus,TZ-204517,,,,,,,,,L5 pickup link
+G02,https://TARAAZU.example/P/tz-204517,PickupStatus,TZ-204517,,,,,,,,,L3 host and route word are case-insensitive; L5 id upper-cased
+G03,https://taraazu.example/p/204517,PickupStatus,TZ-204517,,,,,,,,,L5 six digits without TZ- prefix
+G04,https://taraazu.example/p/TZ204517/,PickupStatus,TZ-204517,,,,,,,,,L5 missing hyphen; L3 trailing slash
+G05,https://taraazu.example/p/TZ-20451,LinkProblem,,,,,,,,,bad_pickup_id,L5 five digits on the web route is not valid
+G06,https://taraazu.example/p/TZ-204517/rate?s=4,RatePickup,TZ-204517,,4,,,,,,,L6 rate screen with stars
+G07,https://taraazu.example/p/TZ-204517/rate?s=9,RatePickup,TZ-204517,,,,,,,,,"L6 stars outside 1-5 become null, screen still opens"
+G08,https://taraazu.example/p/TZ-204517/rate?s=3&s=5,RatePickup,TZ-204517,,3,,,,,,,L4 first value of a repeated parameter wins
+G09,https://taraazu.example/p/TZ-204517/reschedule?d=2026-12-04,Reschedule,TZ-204517,,,2026-12-04,,,,,,L6 reschedule with a real date
+G10,https://taraazu.example/p/TZ-204517/reschedule?d=2026-11-31,Reschedule,TZ-204517,,,,,,,,,L6 30 November is the last day; date becomes null
+G11,https://taraazu.example/p/TZ-204517/cancel,LinkProblem,,,,,,,,,unknown_path,L3 unknown action after the id
+G12,https://taraazu.example/rates/W07,RateCard,,W07,,,,,,,,L7 ward rate card
+G13,https://taraazu.example/rates/w7?lang=GU,RateCard,,W07,,,,,,gu,,L7 ward normalised; L9 lang lower-cased
+G14,https://taraazu.example/rates/W21,LinkProblem,,,,,,,,,unknown_ward,L7 ward outside W01-W19 in the path is an error
+G15,https://taraazu.example/rates?ward=W33,RateCard,,,,,,,,,,L4 query values are hints: bad ward in the query becomes null
+G16,https://taraazu.example/rates?lang=mr,RateCard,,,,,,,,,,L9 unsupported language becomes null
+G17,https://taraazu.example/agent/AG-0291,AgentProfile,,,,,AG-0291,,,,,L7 agent profile
+G18,https://taraazu.example/agent/ag0291,AgentProfile,,,,,AG-0291,,,,,"L7 agent code without hyphen, lower case"
+G19,https://taraazu.example/agent/AG-29,LinkProblem,,,,,,,,,bad_agent_code,L7 agent code must have four digits
+G20,https://taraazu.example/join?ref=hq4tz8,Referral,,,,,,HQ4TZ8,,,,L8 referral code upper-cased
+G21,https://taraazu.example/join?ref=HQ4TZ0,Referral,,,,,,,,,,L8 0 is not in the referral alphabet; code becomes null
+G22,https://taraazu.example/book?ward=12&slot=Evening,BookPickup,,W12,,,,,evening,,,L8 book with ward and slot
+G23,https://taraazu.example/book?slot=night,BookPickup,,,,,,,,,,L8 unknown slot becomes null
+G24,https://tzu.example/204517,PickupStatus,TZ-204517,,,,,,,,,L10 short pickup link
+G25,https://tzu.example/R204517?s=2,RatePickup,TZ-204517,,2,,,,,,,L10 short rate link
+G26,https://tzu.example/2045,LinkProblem,,,,,,,,,bad_pickup_id,L10 short link with the wrong number of digits
+G27,taraazu://pickup?id=31876,PickupStatus,TZ-031876,,,,,,,,,"L11 legacy 2025 link, five-digit id is zero-padded"
+G28,taraazu://rate?id=204517&stars=5,RatePickup,TZ-204517,,5,,,,,,,L11 legacy rate link
+G29,taraazu://rates?ward=19,RateCard,,W19,,,,,,,,L11 legacy ward rates
+G30,taraazu://rates?ward=0,LinkProblem,,,,,,,,,unknown_ward,"L11 legacy ward is a required part, so a bad ward is an error"
+G31,taraazu://wallet,LinkProblem,,,,,,,,,unknown_path,L11 legacy action that no longer exists
+G32,taraazu.example/p/TZ-204517,PickupStatus,TZ-204517,,,,,,,,,"L1 no scheme typed, known host"
+G33,  https://taraazu.example/p/TZ-204517).,PickupStatus,TZ-204517,,,,,,,,,L1 trim spaces and SMS punctuation
+G34,​https://taraazu.example/p/TZ-204517,PickupStatus,TZ-204517,,,,,,,,,L1 zero-width space from a forwarded WhatsApp message
+G35,https://taraazu.example//p//TZ%2D204517?utm_source=sms#top,PickupStatus,TZ-204517,,,,,,,,,"L3 double slashes, percent-decoding; L4 tracking and fragment ignored"
+G36,https://taraazu.example.pay-later.test/p/TZ-204517,LinkProblem,,,,,,,,,foreign_host,L2 look-alike host is not Taraazu
+G37,https://taraazu.example@pay-later.test/p/TZ-204517,LinkProblem,,,,,,,,,foreign_host,L2 text before @ is not the host
+G38,javascript:alert('hi'),LinkProblem,,,,,,,,,unsupported_scheme,L12 unsupported scheme
+G39,,LinkProblem,,,,,,,,,empty,L1 empty
+G40,https://taraazu.example/p/TZ-2045%E0%A4,LinkProblem,,,,,,,,,malformed,L3 path part that cannot be percent-decoded

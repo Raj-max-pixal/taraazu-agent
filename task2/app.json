@@ -1,0 +1,76 @@
+{
+  "expo": {
+    "name": "taraazu-home",
+    "slug": "taraazu-home",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "taraazu",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "example.taraazu.home",
+      "associatedDomains": [
+        "applinks:taraazu.example",
+        "applinks:www.taraazu.example",
+        "applinks:tzu.example"
+      ]
+    },
+    "android": {
+      "package": "example.taraazu.home",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ],
+          "data": [
+            { "scheme": "https", "host": "taraazu.example", "pathPrefix": "/p" },
+            { "scheme": "https", "host": "taraazu.example", "pathPrefix": "/rates" },
+            { "scheme": "https", "host": "taraazu.example", "pathPrefix": "/agent" },
+            { "scheme": "https", "host": "taraazu.example", "pathPrefix": "/join" },
+            { "scheme": "https", "host": "taraazu.example", "pathPrefix": "/book" },
+            { "scheme": "https", "host": "www.taraazu.example", "pathPrefix": "/p" },
+            { "scheme": "https", "host": "www.taraazu.example", "pathPrefix": "/rates" },
+            { "scheme": "https", "host": "www.taraazu.example", "pathPrefix": "/agent" },
+            { "scheme": "https", "host": "www.taraazu.example", "pathPrefix": "/join" },
+            { "scheme": "https", "host": "www.taraazu.example", "pathPrefix": "/book" },
+            { "scheme": "http", "host": "taraazu.example", "pathPrefix": "/p" },
+            { "scheme": "http", "host": "taraazu.example", "pathPrefix": "/rates" },
+            { "scheme": "http", "host": "taraazu.example", "pathPrefix": "/agent" },
+            { "scheme": "http", "host": "taraazu.example", "pathPrefix": "/join" },
+            { "scheme": "http", "host": "taraazu.example", "pathPrefix": "/book" },
+            { "scheme": "http", "host": "www.taraazu.example", "pathPrefix": "/p" },
+            { "scheme": "http", "host": "www.taraazu.example", "pathPrefix": "/rates" },
+            { "scheme": "http", "host": "www.taraazu.example", "pathPrefix": "/agent" },
+            { "scheme": "http", "host": "www.taraazu.example", "pathPrefix": "/join" },
+            { "scheme": "http", "host": "www.taraazu.example", "pathPrefix": "/book" }
+          ]
+        },
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ],
+          "data": [
+            { "scheme": "https", "host": "tzu.example" },
+            { "scheme": "http", "host": "tzu.example" }
+          ]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

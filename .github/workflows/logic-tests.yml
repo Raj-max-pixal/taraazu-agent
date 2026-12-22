@@ -1,6 +1,6 @@
 name: logic-tests
 
-# Runs the plain-JavaScript tests in test/ on every push.
+# Runs the plain-JavaScript tests for both apps in this repo.
 # They need no npm packages, so there is no install step.
 
 on:
@@ -15,5 +15,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --test
-      - run: node scripts/check-catalogues.js
+      - name: Task 2 tests (task2/)
+        working-directory: task2
+        run: node --test
+      - name: Task 2 audit (task2/)
+        working-directory: task2
+        run: node scripts/audit-links.js
+      - name: Task 3 tests (task3/)
+        working-directory: task3
+        run: node --test
+      - name: Task 3 catalogue checker (task3/)
+        working-directory: task3
+        run: node scripts/check-catalogues.js
