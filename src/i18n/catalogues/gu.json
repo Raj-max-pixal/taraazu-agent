@@ -1,6 +1,6 @@
 {
   "app.name": "Taraazu Agent",
-  "nav.today": " આજે",
+  "nav.today": "આજે",
   "nav.pickup": "પિકઅપ",
   "nav.receipt": "રસીદ",
   "nav.rates": "ભાવ",
@@ -8,11 +8,12 @@
   "today.greeting": "સુપ્રભાત, {name}",
   "today.date_label": "{date} નો રૂટ",
   "today.stops_count": {
+    "one": "{count} સ્ટોપ",
     "other": "{count} સ્ટોપ"
   },
   "today.done_count": {
     "one": "{count} પિકઅપ પૂરું",
-    "other": "પિકઅપ પૂરા"
+    "other": "{count} પિકઅપ પૂરા"
   },
   "today.total_weight": "કુલ વેઇટ: {weight}",
   "today.total_paid": "ઘરોને ચુકવણી: {amount}",
@@ -23,7 +24,6 @@
   "today.slot.morning": "સવાર",
   "today.slot.afternoon": "બપોર",
   "today.slot.evening": "સાંજ",
-  "today.weather_note": "આજે વરસાદ પડી શકે છે.",
   "pickup.title": "તોલો અને ચૂકવો",
   "pickup.household": "ઘર",
   "pickup.ward": "વોર્ડ {ward}",
@@ -32,28 +32,29 @@
   "pickup.weight_label": "વજન",
   "pickup.weight_hint": "વજન ગ્રામમાં લખો",
   "pickup.pieces_label": "નંગ",
-  "pickup.items_count": "{count} વસ્તુઓ",
+  "pickup.items_count": {
+    "one": "{count} વસ્તુ",
+    "other": "{count} વસ્તુઓ"
+  },
   "pickup.payment_mode": "ચુકવણીની રીત",
   "pickup.mode.cash": "કેશ",
   "pickup.mode.upi": "UPI",
   "pickup.total": "કુલ ચુકવણી",
   "pickup.save_pay": "સેવ કરો અને ચૂકવો",
   "pickup.error.zero_weight": "વજન શૂન્યથી વધુ હોવું જોઈએ.",
-  "pickup.confirm": "{household} ને {amout} ચૂકવવા છે?",
-  "pickup.photo_button": "ફોટો લો",
+  "pickup.confirm": "{household} ને {amount} ચૂકવવા છે?",
   "receipt.title": "બિલ",
-  "receipt.number": "રસીદ નં. %s",
+  "receipt.number": "રસીદ નં. {number}",
   "receipt.date": "તારીખ: {date}",
   "receipt.agent": "એજન્ટ: {agent}",
   "receipt.col_item": "વસ્તુ",
   "receipt.col_weight": "વજન",
   "receipt.col_rate": "ભાવ",
-  "receipt.col_amount": "રકમ ",
+  "receipt.col_amount": "રકમ",
   "receipt.subtotal": "પેટા સરવાળો",
   "receipt.rounding": "રાઉન્ડિંગ",
   "receipt.total_paid": "કુલ ચૂકવેલ",
   "receipt.paid_by": "{mode} થી ચૂકવેલ",
-  "receipt.gst_line": "GST શામેલ",
   "rates.title": "આજના ભાવ",
   "rates.per_kg": "પ્રતિ કિલો",
   "rates.per_piece": "per piece",
@@ -95,7 +96,5 @@
   "sync.pending": {
     "one": "{count} પિકઅપ સિંક બાકી",
     "other": "{count} પિકઅપ સિંક બાકી"
-  },
-  "nav.rates": "ભાવપત્રક",
-  "receipt.total_paid": "કુલ ચુકવણી"
+  }
 }

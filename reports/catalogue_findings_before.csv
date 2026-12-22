@@ -1,0 +1,49 @@
+locale,key,code,severity,message
+gu,nav.rates,DUPLICATE_KEY,error,"Key ""nav.rates"" appears 2 times in the raw file; the first copy is used"
+gu,receipt.total_paid,DUPLICATE_KEY,error,"Key ""receipt.total_paid"" appears 2 times in the raw file; the first copy is used"
+gu,nav.today,WHITESPACE,error,Value starts or ends with whitespace
+gu,today.stops_count,PLURAL_SHAPE,error,"English and the translation disagree on string vs plural object, or the plural forms are not exactly one/other"
+gu,today.done_count,PLACEHOLDER_MISMATCH,error,other: English has {count}; gu has (none)
+gu,today.total_weight,GLOSSARY_VIOLATION,warning,"Approved term missing: ""weight"" needs ""વજન"" in gu (value: ""કુલ વેઇટ: {weight}"")"
+gu,today.weather_note,STALE_KEY,error,Key does not exist in English (stale export row)
+gu,pickup.items_count,PLURAL_SHAPE,error,"English and the translation disagree on string vs plural object, or the plural forms are not exactly one/other"
+gu,pickup.mode.cash,GLOSSARY_VIOLATION,warning,"Approved term missing: ""cash"" needs ""રોકડ"" in gu (value: ""કેશ"")"
+gu,pickup.confirm,PLACEHOLDER_MISMATCH,error,"English has {amount}, {household}; gu has {amout}, {household}"
+gu,pickup.photo_button,STALE_KEY,error,Key does not exist in English (stale export row)
+gu,receipt.title,GLOSSARY_VIOLATION,warning,"Approved term missing: ""receipt"" needs ""રસીદ"" in gu (value: ""બિલ"")"
+gu,receipt.number,PLACEHOLDER_MISMATCH,error,English has {number}; gu has %s
+gu,receipt.col_amount,WHITESPACE,error,Value starts or ends with whitespace
+gu,receipt.gst_line,STALE_KEY,error,Key does not exist in English (stale export row)
+gu,rates.per_piece,UNTRANSLATED,warning,Translation is exactly the same as English
+gu,settings.version,UNTRANSLATED,warning,Translation is exactly the same as English
+gu,item.NP,GLOSSARY_VIOLATION,warning,"Approved term missing: ""newspaper"" needs ""છાપાં"" in gu (value: ""અખબાર"")"
+gu,common.retry,UNTRANSLATED,warning,Translation is exactly the same as English
+gu,today.empty,MISSING_KEY,warning,Key exists in English but is missing in this locale
+gu,today.start_button,MISSING_KEY,warning,Key exists in English but is missing in this locale
+gu,pickup.below_minimum,MISSING_KEY,warning,Key exists in English but is missing in this locale
+gu,pickup.error.too_heavy,MISSING_KEY,warning,Key exists in English but is missing in this locale
+gu,receipt.share,MISSING_KEY,warning,Key exists in English but is missing in this locale
+gu,receipt.footer,MISSING_KEY,warning,Key exists in English but is missing in this locale
+gu,rates.effective,MISSING_KEY,warning,Key exists in English but is missing in this locale
+gu,rates.updated,MISSING_KEY,warning,Key exists in English but is missing in this locale
+gu,rates.ward_note,MISSING_KEY,warning,Key exists in English but is missing in this locale
+gu,settings.help,MISSING_KEY,warning,Key exists in English but is missing in this locale
+gu,common.cancel,MISSING_KEY,warning,Key exists in English but is missing in this locale
+gu,error.network,MISSING_KEY,warning,Key exists in English but is missing in this locale
+hi,nav.settings,DUPLICATE_KEY,error,"Key ""nav.settings"" appears 2 times in the raw file; the first copy is used"
+hi,today.greeting,PLACEHOLDER_MISMATCH,error,English has {name}; hi has {नाम}
+hi,today.done_count,PLURAL_SHAPE,error,"English and the translation disagree on string vs plural object, or the plural forms are not exactly one/other"
+hi,today.total_weight,PLACEHOLDER_MISMATCH,error,English has {weight}; hi has {wieght}
+hi,today.slot.evening,UNTRANSLATED,warning,Translation is exactly the same as English
+hi,pickup.add_item,WHITESPACE,error,Value starts or ends with whitespace
+hi,pickup.weight_label,GLOSSARY_VIOLATION,warning,"Approved term missing: ""weight"" needs ""वज़न"" in hi (value: ""वजन"")"
+hi,pickup.photo_button,STALE_KEY,error,Key does not exist in English (stale export row)
+hi,receipt.rounding,UNTRANSLATED,warning,Translation is exactly the same as English
+hi,receipt.gst_line,STALE_KEY,error,Key does not exist in English (stale export row)
+hi,rates.title,GLOSSARY_VIOLATION,warning,"Approved term missing: ""rate"" needs ""भाव"" in hi (value: ""आज के रेट"")"
+hi,item.CB,GLOSSARY_VIOLATION,warning,"Approved term missing: ""cardboard"" needs ""गत्ता"" in hi (value: ""कार्डबोर्ड"")"
+hi,pickup.error.too_heavy,MISSING_KEY,warning,Key exists in English but is missing in this locale
+hi,receipt.share,MISSING_KEY,warning,Key exists in English but is missing in this locale
+hi,rates.ward_note,MISSING_KEY,warning,Key exists in English but is missing in this locale
+hi,settings.help,MISSING_KEY,warning,Key exists in English but is missing in this locale
+hi,error.network,MISSING_KEY,warning,Key exists in English but is missing in this locale

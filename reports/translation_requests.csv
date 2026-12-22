@@ -1,0 +1,30 @@
+locale,key,english,issue,current_value
+gu,today.total_weight,Total weight: {weight},GLOSSARY_VIOLATION,કુલ વેઇટ: {weight}
+gu,pickup.mode.cash,Cash,GLOSSARY_VIOLATION,કેશ
+gu,receipt.title,Receipt,GLOSSARY_VIOLATION,બિલ
+gu,rates.per_piece,per piece,UNTRANSLATED,per piece
+gu,settings.version,Version {version},UNTRANSLATED,Version {version}
+gu,item.NP,Newspaper,GLOSSARY_VIOLATION,અખબાર
+gu,common.retry,Try again,UNTRANSLATED,Try again
+gu,today.empty,No pickups planned for today.,MISSING_KEY,
+gu,today.start_button,Start next pickup,MISSING_KEY,
+gu,pickup.below_minimum,Below {amount}. Nothing to pay; thank the household for the donation.,MISSING_KEY,
+gu,pickup.error.too_heavy,More than {weight} in one line. Please split it.,MISSING_KEY,
+gu,receipt.share,Share receipt,MISSING_KEY,
+gu,receipt.footer,Thank you for keeping Surat clean. Rates are per kg unless marked per piece.,MISSING_KEY,
+gu,rates.effective,Effective from {date},MISSING_KEY,
+gu,rates.updated,Updated {when},MISSING_KEY,
+gu,rates.ward_note,Same rates in all {count} wards.,MISSING_KEY,
+gu,settings.help,Need help? Call your supervisor from the Today screen.,MISSING_KEY,
+gu,common.cancel,Cancel,MISSING_KEY,
+gu,error.network,No network. Your work is saved on the phone.,MISSING_KEY,
+hi,today.slot.evening,Evening,UNTRANSLATED,Evening
+hi,pickup.weight_label,Weight,GLOSSARY_VIOLATION,वजन
+hi,receipt.rounding,Rounding,UNTRANSLATED,Rounding
+hi,rates.title,Today's rates,GLOSSARY_VIOLATION,आज के रेट
+hi,item.CB,Cardboard,GLOSSARY_VIOLATION,कार्डबोर्ड
+hi,pickup.error.too_heavy,More than {weight} in one line. Please split it.,MISSING_KEY,
+hi,receipt.share,Share receipt,MISSING_KEY,
+hi,rates.ward_note,Same rates in all {count} wards.,MISSING_KEY,
+hi,settings.help,Need help? Call your supervisor from the Today screen.,MISSING_KEY,
+hi,error.network,No network. Your work is saved on the phone.,MISSING_KEY,

@@ -5,16 +5,17 @@
   "nav.receipt": "रसीद",
   "nav.rates": "भाव",
   "nav.settings": "सेटिंग्स",
-  "today.greeting": "सुप्रभात, {नाम}",
+  "today.greeting": "सुप्रभात, {name}",
   "today.date_label": "{date} का रूट",
   "today.stops_count": {
     "one": "{count} स्टॉप",
     "other": "{count} स्टॉप"
   },
   "today.done_count": {
-    "one": "{count} पिकअप पूरा"
+    "one": "{count} पिकअप पूरा",
+    "other": "{count} पिकअप पूरे"
   },
-  "today.total_weight": "कुल वज़न: {wieght}",
+  "today.total_weight": "कुल वज़न: {weight}",
   "today.total_paid": "घरों को भुगतान: {amount}",
   "today.ward_month_total": "इस महीने वार्ड {ward}: {amount}",
   "today.status.pending": "बाकी",
@@ -28,7 +29,7 @@
   "pickup.title": "तौलें और भुगतान करें",
   "pickup.household": "घर",
   "pickup.ward": "वार्ड {ward}",
-  "pickup.add_item": "सामान जोड़ें ",
+  "pickup.add_item": "सामान जोड़ें",
   "pickup.remove_item": "हटाएँ",
   "pickup.weight_label": "वजन",
   "pickup.weight_hint": "वज़न ग्राम में लिखें",
@@ -45,7 +46,6 @@
   "pickup.below_minimum": "{amount} से कम। भुगतान नहीं; दान के लिए घर का धन्यवाद करें।",
   "pickup.error.zero_weight": "वज़न शून्य से ज़्यादा होना चाहिए।",
   "pickup.confirm": "{household} को {amount} का भुगतान करें?",
-  "pickup.photo_button": "फ़ोटो लें",
   "receipt.title": "रसीद",
   "receipt.number": "रसीद नं. {number}",
   "receipt.date": "तारीख: {date}",
@@ -59,7 +59,6 @@
   "receipt.total_paid": "कुल भुगतान",
   "receipt.paid_by": "{mode} से भुगतान",
   "receipt.footer": "सूरत को साफ़ रखने के लिए धन्यवाद। भाव प्रति किलो हैं, जब तक प्रति नग न लिखा हो।",
-  "receipt.gst_line": "GST शामिल",
   "rates.title": "आज के रेट",
   "rates.per_kg": "प्रति किलो",
   "rates.per_piece": "प्रति नग",
@@ -104,6 +103,5 @@
   "sync.pending": {
     "one": "{count} पिकअप सिंक होना बाकी",
     "other": "{count} पिकअप सिंक होने बाकी"
-  },
-  "nav.settings": "सेटिंग"
+  }
 }
