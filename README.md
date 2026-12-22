@@ -30,3 +30,7 @@ cd task3 && npm run check     # catalogue checker, 0 errors
 
 To run an app: `cd task2` (or `task3`), `npm install`, `npx expo start`,
 then press `w` for the web build or scan the QR code with Expo Go.
+
+
+
+> This is an internship project from [Torodo](https://torodo.in/dashboard#tasks). The internship was cracked for free through my previous hackathon.
