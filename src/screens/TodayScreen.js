@@ -2,8 +2,6 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useI18n } from '../i18n/I18nContext';
 import day from '../data/sampleDay';
 
-const STATUS_LABELS = { pending: 'Pending', done: 'Done', skipped: 'Skipped' };
-
 export default function TodayScreen({ onStartPickup }) {
   const { t, fmt } = useI18n();
   const doneCount = day.stops.filter((s) => s.status === 'done').length;
@@ -18,7 +16,7 @@ export default function TodayScreen({ onStartPickup }) {
       <View style={styles.summary}>
         <Text style={styles.summaryLine}>{t('today.stops_count', { count: day.stops.length })}</Text>
         <Text style={styles.summaryLine}>{t('today.done_count', { count: doneCount })}</Text>
-        <Text style={styles.summaryLine}>Total weight: {fmt.weight(totalGrams)}</Text>
+        <Text style={styles.summaryLine}>{t('today.total_weight', { weight: fmt.weight(totalGrams) })}</Text>
         <Text style={styles.summaryLine}>{t('today.total_paid', { amount: fmt.money(totalPaid) })}</Text>
         <Text style={styles.summaryLine}>
           {t('today.ward_month_total', { ward: day.ward, amount: fmt.moneyShort(day.wardMonthTotalPaise) })}
@@ -27,7 +25,7 @@ export default function TodayScreen({ onStartPickup }) {
       </View>
 
       {day.stops.length === 0 ? (
-        <Text style={styles.empty}>No pickups planned for today.</Text>
+        <Text style={styles.empty}>{t('today.empty')}</Text>
       ) : (
         day.stops.map((stop) => (
           <View key={stop.id} style={styles.stop}>
@@ -35,13 +33,13 @@ export default function TodayScreen({ onStartPickup }) {
               <Text style={styles.household}>{stop.household}</Text>
               <Text style={styles.slot}>{t(`today.slot.${stop.slot}`)}</Text>
             </View>
-            <Text style={[styles.status, styles[stop.status]]}>{STATUS_LABELS[stop.status]}</Text>
+            <Text style={[styles.status, styles[stop.status]]}>{t(`today.status.${stop.status}`)}</Text>
           </View>
         ))
       )}
 
       <Pressable accessibilityRole="button" style={styles.button} onPress={onStartPickup}>
-        <Text style={styles.buttonText}>Start next pickup</Text>
+        <Text style={styles.buttonText}>{t('today.start_button')}</Text>
       </Pressable>
     </ScrollView>
   );

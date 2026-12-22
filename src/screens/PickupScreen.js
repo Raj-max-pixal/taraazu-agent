@@ -12,7 +12,7 @@ export default function PickupScreen() {
   const totals = receiptTotals(day.pickup.lines, day.rates.items, mode);
 
   function confirmPay() {
-    Alert.alert(`Pay ${fmt.money(totals.total)} to ${day.pickup.household}?`, '', [
+    Alert.alert(t('pickup.confirm', { amount: fmt.money(totals.total), household: day.pickup.household }), '', [
       { text: t('common.cancel'), style: 'cancel' },
       { text: t('common.ok') },
     ]);
@@ -20,7 +20,7 @@ export default function PickupScreen() {
 
   return (
     <ScrollView contentContainerStyle={styles.wrap} keyboardShouldPersistTaps="handled">
-      <Text style={styles.heading}>Weigh and pay</Text>
+      <Text style={styles.heading}>{t('pickup.title')}</Text>
       <Text style={styles.sub}>
         {day.pickup.household} · {t('pickup.ward', { ward: day.pickup.ward })}
       </Text>
@@ -34,7 +34,7 @@ export default function PickupScreen() {
               style={styles.input}
               defaultValue={String(row.grams)}
               keyboardType="number-pad"
-              placeholder="Enter weight in grams"
+              placeholder={t('pickup.weight_hint')}
               accessibilityLabel={t('pickup.weight_label')}
             />
           ) : (
@@ -47,10 +47,10 @@ export default function PickupScreen() {
       ))}
 
       <Pressable accessibilityRole="button" style={styles.secondary}>
-        <Text style={styles.secondaryText}>Add item</Text>
+        <Text style={styles.secondaryText}>{t('pickup.add_item')}</Text>
       </Pressable>
 
-      <Text style={styles.label}>Payment mode</Text>
+      <Text style={styles.label}>{t('pickup.payment_mode')}</Text>
       <View style={styles.modes}>
         {MODES.map((m) => (
           <Pressable
@@ -70,7 +70,7 @@ export default function PickupScreen() {
       </View>
 
       <Pressable accessibilityRole="button" style={styles.saveButton} onPress={confirmPay}>
-        <Text style={styles.saveText} numberOfLines={1}>Save and pay</Text>
+        <Text style={styles.saveText} numberOfLines={1}>{t('pickup.save_pay')}</Text>
       </Pressable>
     </ScrollView>
   );

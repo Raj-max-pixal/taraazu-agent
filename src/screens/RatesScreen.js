@@ -18,7 +18,7 @@ export default function RatesScreen() {
           </View>
         </View>
       ))}
-      <Text style={styles.note}>Same rates in all 19 wards.</Text>
+      <Text style={styles.note}>{t('rates.ward_note', { count: 19 })}</Text>
     </ScrollView>
   );
 }

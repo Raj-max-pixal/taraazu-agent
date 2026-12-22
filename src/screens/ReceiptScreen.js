@@ -18,7 +18,7 @@ export default function ReceiptScreen() {
       <View style={styles.headRow}>
         <Text style={[styles.cell, styles.cellItem, styles.colHead]}>{t('receipt.col_item')}</Text>
         <Text style={[styles.cell, styles.colHead]}>{t('receipt.col_weight')}</Text>
-        <Text style={[styles.cell, styles.colHead]}>Rate</Text>
+        <Text style={[styles.cell, styles.colHead]}>{t('receipt.col_rate')}</Text>
         <Text style={[styles.cell, styles.colHead]}>{t('receipt.col_amount')}</Text>
       </View>
       {totals.rows.map((row) => (
@@ -48,9 +48,9 @@ export default function ReceiptScreen() {
       <Text style={styles.meta}>{t('receipt.paid_by', { mode: t(`pickup.mode.${p.mode}`) })}</Text>
 
       <Pressable accessibilityRole="button" style={styles.button}>
-        <Text style={styles.buttonText}>Share receipt</Text>
+        <Text style={styles.buttonText}>{t('receipt.share')}</Text>
       </Pressable>
-      <Text style={styles.footer}>Thank you for keeping Surat clean. Rates are per kg unless marked per piece.</Text>
+      <Text style={styles.footer}>{t('receipt.footer')}</Text>
     </ScrollView>
   );
 }
