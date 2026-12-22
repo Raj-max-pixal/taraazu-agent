@@ -14,9 +14,17 @@ const PSEUDO_MAP = {
   N: 'Ñ', O: 'Ö', P: 'Þ', Q: 'Ǫ', R: 'Ŕ', S: 'Š', T: 'Ţ', U: 'Û', V: 'Ṽ', W: 'Ŵ', X: 'Ẋ', Y: 'Ý', Z: 'Ž',
 };
 
-// TODO (I5): implement. The starter returns the text unchanged.
+// Replaces ASCII letters outside {...} placeholders using PSEUDO_MAP, counts
+// those letters, appends about 40% as many '~' characters and wraps in [ ].
 function pseudo(text) {
-  return text;
+  const source = typeof text === 'string' ? text : '';
+  let letters = 0;
+  const mapped = source.replace(/\{[^{}]*\}|[A-Za-z]/g, (chunk) => {
+    if (chunk.startsWith('{')) return chunk; // placeholder: leave untouched
+    letters += 1;
+    return PSEUDO_MAP[chunk] || chunk;
+  });
+  return `[${mapped}${'~'.repeat(Math.ceil(letters * 0.4))}]`;
 }
 
 module.exports = { PSEUDO_MAP, pseudo };
