@@ -65,7 +65,7 @@ const styles = StyleSheet.create({
   stopText: { flex: 1, gap: 2 },
   household: { fontSize: 15, fontWeight: '600', color: '#2b2b2b' },
   slot: { fontSize: 13, color: '#666' },
-  status: { fontSize: 13, fontWeight: '700', paddingHorizontal: 10, paddingVertical: 4, borderRadius: 12, overflow: 'hidden' },
+  status: { fontSize: 13, fontWeight: '700', paddingHorizontal: 10, paddingVertical: 4, borderRadius: 12, overflow: 'hidden', flexShrink: 1, textAlign: 'center' },
   pending: { backgroundColor: '#fff4d6', color: '#8a5a00' },
   done: { backgroundColor: '#dff2e6', color: '#1f6b3d' },
   skipped: { backgroundColor: '#eee', color: '#666' },

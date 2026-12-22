@@ -54,7 +54,7 @@ const styles = StyleSheet.create({
   wrap: { padding: 16, gap: 10 },
   heading: { fontSize: 22, fontWeight: '700', color: '#2b2b2b' },
   label: { fontSize: 14, fontWeight: '700', color: '#555', marginTop: 8 },
-  chips: { flexDirection: 'row', gap: 8 },
+  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   chip: { paddingHorizontal: 18, paddingVertical: 9, borderRadius: 20, borderWidth: 1, borderColor: '#cfc6b8', backgroundColor: '#fff' },
   chipOn: { backgroundColor: '#2f6b4f', borderColor: '#2f6b4f' },
   chipText: { fontSize: 15, color: '#2b2b2b' },

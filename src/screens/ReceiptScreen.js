@@ -17,15 +17,15 @@ export default function ReceiptScreen() {
 
       <View style={styles.headRow}>
         <Text style={[styles.cell, styles.cellItem, styles.colHead]}>{t('receipt.col_item')}</Text>
-        <Text style={[styles.cell, styles.colHead]}>{t('receipt.col_weight')}</Text>
-        <Text style={[styles.cell, styles.colHead]}>{t('receipt.col_rate')}</Text>
+        <Text style={[styles.cell, styles.cellWeight, styles.colHead]}>{t('receipt.col_weight')}</Text>
+        <Text style={[styles.cell, styles.cellRate, styles.colHead]}>{t('receipt.col_rate')}</Text>
         <Text style={[styles.cell, styles.colHead]}>{t('receipt.col_amount')}</Text>
       </View>
       {totals.rows.map((row) => (
         <View key={row.code} style={styles.row}>
           <Text style={[styles.cell, styles.cellItem]}>{t(`item.${row.code}`)}</Text>
-          <Text style={styles.cell}>{row.unit === 'kg' ? fmt.weight(row.grams) : String(row.pieces)}</Text>
-          <Text style={styles.cell}>
+          <Text style={[styles.cell, styles.cellWeight]}>{row.unit === 'kg' ? fmt.weight(row.grams) : String(row.pieces)}</Text>
+          <Text style={[styles.cell, styles.cellRate]}>
             {fmt.money(row.ratePaise)} {row.unit === 'kg' ? t('rates.per_kg') : t('rates.per_piece')}
           </Text>
           <Text style={styles.cell}>{fmt.money(row.amountPaise)}</Text>
@@ -41,7 +41,7 @@ export default function ReceiptScreen() {
         <Text style={styles.sumValue}>{fmt.money(totals.rounding)}</Text>
       </View>
       <View style={styles.totalRow}>
-        <Text style={styles.totalText} numberOfLines={1}>
+        <Text style={styles.totalText}>
           {t('receipt.total_paid')}: {fmt.money(totals.total)}
         </Text>
       </View>
@@ -59,16 +59,18 @@ const styles = StyleSheet.create({
   wrap: { padding: 16, gap: 6 },
   heading: { fontSize: 22, fontWeight: '700', color: '#2b2b2b', marginBottom: 4 },
   meta: { fontSize: 14, color: '#555' },
-  headRow: { flexDirection: 'row', marginTop: 10, borderBottomWidth: 1, borderBottomColor: '#cfc6b8', paddingBottom: 4 },
-  row: { flexDirection: 'row', paddingVertical: 6, borderBottomWidth: 1, borderBottomColor: '#f0ebe3' },
-  cell: { flex: 1, fontSize: 13, color: '#2b2b2b' },
+  headRow: { flexDirection: 'row', gap: 6, marginTop: 10, borderBottomWidth: 1, borderBottomColor: '#cfc6b8', paddingBottom: 4 },
+  row: { flexDirection: 'row', gap: 6, paddingVertical: 6, borderBottomWidth: 1, borderBottomColor: '#f0ebe3' },
+  cell: { flex: 1, fontSize: 13, color: '#2b2b2b', flexShrink: 1 },
   cellItem: { flex: 1.4 },
+  cellWeight: { flex: 0.9 },
+  cellRate: { flex: 1.3 },
   colHead: { fontWeight: '700', color: '#555' },
   sumRow: { flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 2 },
   sumLabel: { fontSize: 14, color: '#555' },
   sumValue: { fontSize: 14, color: '#2b2b2b' },
-  totalRow: { width: '60%', alignSelf: 'flex-end', marginTop: 6 },
-  totalText: { fontSize: 18, fontWeight: '700', textAlign: 'right' },
+  totalRow: { alignSelf: 'flex-end', marginTop: 6 },
+  totalText: { fontSize: 18, fontWeight: '700', textAlign: 'right', flexShrink: 1 },
   button: { backgroundColor: '#2f6b4f', borderRadius: 10, paddingVertical: 12, alignItems: 'center', marginTop: 12 },
   buttonText: { color: '#fff', fontSize: 16, fontWeight: '700' },
   footer: { fontSize: 12, color: '#777', marginTop: 10, lineHeight: 18 },

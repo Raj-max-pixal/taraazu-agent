@@ -41,13 +41,15 @@ function Shell({ onChangeLocale, onChangeDigits }) {
       </View>
       <View style={styles.body}>{screen}</View>
       <View style={styles.tabBar}>
-        {TABS.map((name) => (
-          <Pressable key={name} accessibilityRole="button" onPress={() => setTab(name)} style={styles.tab}>
-            <Text style={[styles.tabText, tab === name && styles.tabTextOn]} numberOfLines={1}>
-              {t(`nav.${name}`)}
-            </Text>
-          </Pressable>
-        ))}
+        {TABS.map((name) => {
+          const label = t(`nav.${name}`);
+          const labelSize = label.length > 13 ? 8 : label.length > 10 ? 10 : 13;
+          return (
+            <Pressable key={name} accessibilityRole="button" onPress={() => setTab(name)} style={styles.tab}>
+              <Text style={[styles.tabText, { fontSize: labelSize }, tab === name && styles.tabTextOn]}>{label}</Text>
+            </Pressable>
+          );
+        })}
       </View>
     </View>
   );
@@ -59,7 +61,7 @@ const styles = StyleSheet.create({
   appName: { fontSize: 17, fontWeight: '700', color: '#2f6b4f' },
   body: { flex: 1 },
   tabBar: { flexDirection: 'row', borderTopWidth: 1, borderTopColor: '#e4ddd2', backgroundColor: '#fff' },
-  tab: { flex: 1, paddingVertical: 12, alignItems: 'center' },
-  tabText: { fontSize: 13, color: '#666' },
+  tab: { flex: 1, paddingVertical: 12, paddingHorizontal: 2, alignItems: 'center', justifyContent: 'center' },
+  tabText: { fontSize: 13, color: '#666', textAlign: 'center', flexShrink: 1 },
   tabTextOn: { color: '#2f6b4f', fontWeight: '700' },
 });

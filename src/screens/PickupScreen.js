@@ -70,7 +70,7 @@ export default function PickupScreen() {
       </View>
 
       <Pressable accessibilityRole="button" style={styles.saveButton} onPress={confirmPay}>
-        <Text style={styles.saveText} numberOfLines={1}>{t('pickup.save_pay')}</Text>
+        <Text style={styles.saveText}>{t('pickup.save_pay')}</Text>
       </Pressable>
     </ScrollView>
   );
@@ -93,8 +93,8 @@ const styles = StyleSheet.create({
   },
   item: { flex: 1, fontSize: 15, color: '#2b2b2b' },
   input: { width: 90, borderWidth: 1, borderColor: '#cfc6b8', borderRadius: 8, paddingHorizontal: 8, paddingVertical: 6 },
-  pieces: { width: 90, fontSize: 14, color: '#444' },
-  amount: { width: 90, textAlign: 'right', fontSize: 15, fontWeight: '600' },
+  pieces: { width: 90, flexShrink: 1, fontSize: 14, color: '#444' },
+  amount: { minWidth: 84, flexShrink: 1, textAlign: 'right', fontSize: 15, fontWeight: '600' },
   secondary: { borderWidth: 1, borderColor: '#2f6b4f', borderRadius: 10, paddingVertical: 10, alignItems: 'center' },
   secondaryText: { color: '#2f6b4f', fontWeight: '700', fontSize: 15 },
   label: { fontSize: 14, fontWeight: '700', color: '#555', marginTop: 6 },
@@ -106,6 +106,6 @@ const styles = StyleSheet.create({
   totalRow: { flexDirection: 'row', justifyContent: 'space-between', marginTop: 8 },
   totalLabel: { fontSize: 17, fontWeight: '700' },
   totalValue: { fontSize: 17, fontWeight: '700' },
-  saveButton: { width: 120, alignSelf: 'flex-end', backgroundColor: '#2f6b4f', borderRadius: 10, paddingVertical: 12, alignItems: 'center' },
-  saveText: { color: '#fff', fontSize: 16, fontWeight: '700' },
+  saveButton: { alignSelf: 'flex-end', backgroundColor: '#2f6b4f', borderRadius: 10, paddingVertical: 12, paddingHorizontal: 24, alignItems: 'center' },
+  saveText: { color: '#fff', fontSize: 16, fontWeight: '700', textAlign: 'center' },
 });
